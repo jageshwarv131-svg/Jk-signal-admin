@@ -1,0 +1,6 @@
+{
+  "name": "JK Signal Name Admin",
+  "description": "Dedicated Admin App for JK Signal Name User App with floating overlay controls and Supabase backend sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
